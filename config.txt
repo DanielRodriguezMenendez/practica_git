@@ -1,2 +1,2 @@
-modo=normal
+modo=produccion
 version=1
